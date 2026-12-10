@@ -19,28 +19,28 @@ Business informatics background, University of Reutlingen.
 ## <img src="assets/icons/ui/stack.svg" width="24" height="24" alt="" />&nbsp; Tech stack
 
 <details open>
-<summary><b>Focus</b> &nbsp;<sub>Next.js · Python · AI agents &amp; MCP</sub></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-focus.svg" /><img src="assets/tech/light/h-focus.svg" width="790" alt="Focus" /></picture></summary>
 <br />
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/focus.svg" /><img src="assets/tech/light/focus.svg" width="830" alt="Go-to stack, AI and agents" /></picture></div>
 <br />
 </details>
 
 <details>
-<summary><b>Languages, web &amp; mobile</b> &nbsp;<sub>Languages · Frontend · Backend · Native mobile</sub></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-web.svg" /><img src="assets/tech/light/h-web.svg" width="790" alt="Languages, web &amp; mobile" /></picture></summary>
 <br />
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/web.svg" /><img src="assets/tech/light/web.svg" width="830" alt="Languages, frontend, backend and native mobile" /></picture></div>
 <br />
 </details>
 
 <details>
-<summary><b>Data &amp; infrastructure</b> &nbsp;<sub>Databases · DevOps · Cloud · Automation</sub></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-infra.svg" /><img src="assets/tech/light/h-infra.svg" width="790" alt="Data &amp; infrastructure" /></picture></summary>
 <br />
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/infra.svg" /><img src="assets/tech/light/infra.svg" width="830" alt="Databases, DevOps, cloud and automation" /></picture></div>
 <br />
 </details>
 
 <details>
-<summary><b>Enterprise &amp; tools</b> &nbsp;<sub>Microsoft &amp; CRM · Testing · Tools · Systems</sub></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-more.svg" /><img src="assets/tech/light/h-more.svg" width="790" alt="Enterprise &amp; tools" /></picture></summary>
 <br />
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/more.svg" /><img src="assets/tech/light/more.svg" width="830" alt="Microsoft and CRM, testing, tools and operating systems" /></picture></div>
 <br />
