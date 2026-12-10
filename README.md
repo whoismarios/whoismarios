@@ -1,61 +1,107 @@
-<div style="width: 100%; padding: 10px; text-align:center; border: 2px solid black; border-radius: 10px;">
+<div align="center">
 
-# Hello There <img style="width:50px; height:50px;" src="https://lumiere-a.akamaihd.net/v1/images/image_24de51ea.gif" />
-
-I'm Marios, a 30-year-old business informatics student at the University of Reutlingen. 
-With a passion for web development and native application development, 
-I enjoy creating immersive user experiences and efficient code. Constantly seeking growth and collaboration, 
-I'm excited to contribute to the GitHub community and work on exciting projects.
-
-### Languages
-[![HTML5](https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5)](https://github.com/whoismarios)
-[![CSS3](https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css3)](https://github.com/whoismarios)
-[![JavaScript](https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript)](https://github.com/whoismarios)
-[![TypeScript](https://img.shields.io/badge/typescript-black?style=for-the-badge&logo=typescript)](https://github.com/whoismarios)
-[![Java](https://img.shields.io/badge/java-black?style=for-the-badge&logo=openjdk)](https://github.com/whoismarios)
-[![PHP](https://img.shields.io/badge/php-black?style=for-the-badge&logo=php&logoColor=white)](https://github.com/whoismarios)
-[![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python)](https://github.com/whoismarios)
-[![SQL](https://img.shields.io/badge/sql-black?style=for-the-badge&logo=mysql)](https://github.com/whoismarios)
-[![MongoDB](https://img.shields.io/badge/mongo-black?style=for-the-badge&logo=mongodb)](https://github.com/whoismarios)
-[![NodeJS](https://img.shields.io/badge/node-black?style=for-the-badge&logo=nodejs)](https://github.com/whoismarios)
-
-### Technologies & Frameworks
-[![Angular](https://img.shields.io/badge/angular-black?style=for-the-badge&logo=angular)](https://github.com/whoismarios)
-[![React](https://img.shields.io/badge/react-black?style=for-the-badge&logo=react)](https://github.com/whoismarios)
-[![React-Native](https://img.shields.io/badge/react-native-black?style=for-the-badge&logo=react)](https://github.com/whoismarios)
-[![Next-JS](https://img.shields.io/badge/next-black?style=for-the-badge&logo=next-js)](https://github.com/whoismarios)
-[![Docker](https://img.shields.io/badge/docker-black?style=for-the-badge&logo=docker)](https://github.com/whoismarios)
-[![Spring Boot](https://img.shields.io/badge/spring-black?style=for-the-badge&logo=spring)](https://github.com/whoismarios)
-
-### OS
-[![MacOS](https://img.shields.io/badge/MacOS-black?style=for-the-badge&logo=MacOS)](https://github.com/whoismarios)
-[![Linux](https://img.shields.io/badge/linux-black?style=for-the-badge&logo=Linux)](https://github.com/whoismarios)
-[![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=Windows)](https://github.com/whoismarios)
-
-
-<div style="width: 100%; display: flex; flex-direction:column; align-items:center; justify-content:space-evenly;">
-  <p>
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=whoismarios&theme=transparent" />
-  </p>
-
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=whoismarios&hide_border=true&card_width=338&theme=transparent" />
-  </p>
-
-  <p>
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=whoismarios&theme=transparent" />
-  </p>
-
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=whoismarios&langs_count=10&exclude_repo=&hide=jupyter%20notebook,vim%20script,cmake,makefile,batchfile,emacs%20lisp,css,html&hide_border=true&theme=transparent" />
-  </p>
-</div>
-
-<div>
-  <a href="https://github.com/whoismarios">
-    <img src="https://komarev.com/ghpvc/?username=whoismarios" />
-  </a>
-</div>
+<img src="assets/banner.svg" width="900" alt="Hello there. General Kenobi. I'm Marios." />
 
 </div>
 
+<br />
+
+## 👋 About me
+
+I'm **Marios**, 30, a developer with a **business informatics** background (University of Reutlingen).
+I build **web apps** and **native apps** and care about two things: software that feels good to use, and code I'm still happy to read a year later.
+
+<table>
+  <tr>
+    <td>🔭&nbsp;<b>Focus</b></td>
+    <td>Full-stack web &amp; mobile apps</td>
+  </tr>
+  <tr>
+    <td>🧰&nbsp;<b>Daily drivers</b></td>
+    <td>TypeScript · Angular · React · Java / Spring Boot</td>
+  </tr>
+</table>
+
+<br />
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<h4>Languages</h4>
+<p>
+  <img src="assets/icons/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript" />
+  <img src="assets/icons/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript" />
+  <img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java" />
+  <img src="assets/icons/python.svg" width="52" height="52" alt="Python" title="Python" />
+  <img src="assets/icons/php.svg" width="52" height="52" alt="PHP" title="PHP" />
+  <img src="assets/icons/html5.svg" width="52" height="52" alt="HTML5" title="HTML5" />
+  <img src="assets/icons/css3.svg" width="52" height="52" alt="CSS3" title="CSS3" />
+  <img src="assets/icons/sql.svg" width="52" height="52" alt="SQL" title="SQL" />
+</p>
+
+<h4>Frameworks &amp; Runtimes</h4>
+<p>
+  <img src="assets/icons/angular.svg" width="52" height="52" alt="Angular" title="Angular" />
+  <img src="assets/icons/react.svg" width="52" height="52" alt="React / React Native" title="React / React Native" />
+  <img src="assets/icons/nextjs.svg" width="52" height="52" alt="Next.js" title="Next.js" />
+  <img src="assets/icons/nodejs.svg" width="52" height="52" alt="Node.js" title="Node.js" />
+  <img src="assets/icons/springboot.svg" width="52" height="52" alt="Spring Boot" title="Spring Boot" />
+</p>
+
+<h4>Data, Tools &amp; Platforms</h4>
+<p>
+  <img src="assets/icons/mongodb.svg" width="52" height="52" alt="MongoDB" title="MongoDB" />
+  <img src="assets/icons/docker.svg" width="52" height="52" alt="Docker" title="Docker" />
+  <img src="assets/icons/git.svg" width="52" height="52" alt="Git" title="Git" />
+  <img src="assets/icons/github.svg" width="52" height="52" alt="GitHub" title="GitHub" />
+  <img src="assets/icons/githubactions.svg" width="52" height="52" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="assets/icons/macos.svg" width="52" height="52" alt="macOS" title="macOS" />
+  <img src="assets/icons/linux.svg" width="52" height="52" alt="Linux" title="Linux" />
+  <img src="assets/icons/windows.svg" width="52" height="52" alt="Windows" title="Windows" />
+</p>
+
+</div>
+
+<br />
+
+## 📊 GitHub, by the numbers
+
+<div align="center">
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/numbers-dark.svg" />
+    <img src="assets/stats/numbers-light.svg" width="410" alt="GitHub in numbers" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg" />
+    <img src="assets/stats/languages-light.svg" width="410" alt="Most used languages" />
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg" />
+    <img src="assets/stats/streak-light.svg" width="830" alt="Contribution streak" />
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg" />
+    <img src="assets/stats/activity-light.svg" width="830" alt="Contribution activity of the last year" />
+  </picture>
+</p>
+
+<sub>Generated daily from the GitHub API by <a href="https://github.com/whoismarios/whoismarios/blob/main/scripts/generate_stats.py">a small script</a> and <a href="https://github.com/whoismarios/whoismarios/actions/workflows/stats.yml">GitHub Actions</a>. No third-party services, so the numbers are always GitHub's own.</sub>
+
+</div>
+
+<br />
+
+<div align="center">
+
+<sub><i>"I have the high ground."</i> — but pull requests are always welcome.</sub>
+
+</div>
