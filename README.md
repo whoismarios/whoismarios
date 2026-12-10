@@ -1,71 +1,69 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="900" alt="Hello there. General Kenobi. I'm Marios." />
+<img src="assets/banner.svg" width="900" alt="Hello there." />
 
 </div>
 
 <br />
 
-## 👋 About me
+## <img src="assets/icons/ui/person.svg" width="24" height="24" alt="" />&nbsp; About
 
-I'm **Marios**, 30, a developer with a **business informatics** background (University of Reutlingen).
-I build **web apps** and **native apps** and care about two things: software that feels good to use, and code I'm still happy to read a year later.
+<img src="https://lumiere-a.akamaihd.net/v1/images/image_24de51ea.gif" align="right" width="96" alt="Obi-Wan waving" />
 
-<table>
-  <tr>
-    <td>🔭&nbsp;<b>Focus</b></td>
-    <td>Full-stack web &amp; mobile apps</td>
-  </tr>
-  <tr>
-    <td>🧰&nbsp;<b>Daily drivers</b></td>
-    <td>TypeScript · Angular · React · Java / Spring Boot</td>
-  </tr>
-</table>
+Software developer. I mostly build with **Next.js** and **Python**: web apps, APIs and the occasional native app.
 
-<br />
+Business informatics background, University of Reutlingen.
 
-## 🛠️ Tech stack
+<br clear="right" />
+
+## <img src="assets/icons/ui/stack.svg" width="24" height="24" alt="" />&nbsp; Tech stack
 
 <div align="center">
 
+<h4>Go-to</h4>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/nextjs.svg" /><img src="assets/icons/light/nextjs.svg" width="136" height="152" alt="Next.js" title="Next.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/python.svg" /><img src="assets/icons/light/python.svg" width="136" height="152" alt="Python" title="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/typescript.svg" /><img src="assets/icons/light/typescript.svg" width="136" height="152" alt="TypeScript" title="TypeScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/react.svg" /><img src="assets/icons/light/react.svg" width="136" height="152" alt="React" title="React" /></picture>
+</p>
+
 <h4>Languages</h4>
 <p>
-  <img src="assets/icons/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript" />
-  <img src="assets/icons/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript" />
-  <img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java" />
-  <img src="assets/icons/python.svg" width="52" height="52" alt="Python" title="Python" />
-  <img src="assets/icons/php.svg" width="52" height="52" alt="PHP" title="PHP" />
-  <img src="assets/icons/html5.svg" width="52" height="52" alt="HTML5" title="HTML5" />
-  <img src="assets/icons/css3.svg" width="52" height="52" alt="CSS3" title="CSS3" />
-  <img src="assets/icons/sql.svg" width="52" height="52" alt="SQL" title="SQL" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/javascript.svg" /><img src="assets/icons/light/javascript.svg" width="104" height="120" alt="JavaScript" title="JavaScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/java.svg" /><img src="assets/icons/light/java.svg" width="104" height="120" alt="Java" title="Java" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/php.svg" /><img src="assets/icons/light/php.svg" width="104" height="120" alt="PHP" title="PHP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/html5.svg" /><img src="assets/icons/light/html5.svg" width="104" height="120" alt="HTML5" title="HTML5" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/css3.svg" /><img src="assets/icons/light/css3.svg" width="104" height="120" alt="CSS3" title="CSS3" /></picture>
 </p>
 
-<h4>Frameworks &amp; Runtimes</h4>
+<h4>Frameworks &amp; runtimes</h4>
 <p>
-  <img src="assets/icons/angular.svg" width="52" height="52" alt="Angular" title="Angular" />
-  <img src="assets/icons/react.svg" width="52" height="52" alt="React / React Native" title="React / React Native" />
-  <img src="assets/icons/nextjs.svg" width="52" height="52" alt="Next.js" title="Next.js" />
-  <img src="assets/icons/nodejs.svg" width="52" height="52" alt="Node.js" title="Node.js" />
-  <img src="assets/icons/springboot.svg" width="52" height="52" alt="Spring Boot" title="Spring Boot" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/nodejs.svg" /><img src="assets/icons/light/nodejs.svg" width="104" height="120" alt="Node.js" title="Node.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/spring.svg" /><img src="assets/icons/light/spring.svg" width="104" height="120" alt="Spring Boot" title="Spring Boot" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/angular.svg" /><img src="assets/icons/light/angular.svg" width="104" height="120" alt="Angular" title="Angular" /></picture>
 </p>
 
-<h4>Data, Tools &amp; Platforms</h4>
+<h4>Data &amp; DevOps</h4>
 <p>
-  <img src="assets/icons/mongodb.svg" width="52" height="52" alt="MongoDB" title="MongoDB" />
-  <img src="assets/icons/docker.svg" width="52" height="52" alt="Docker" title="Docker" />
-  <img src="assets/icons/git.svg" width="52" height="52" alt="Git" title="Git" />
-  <img src="assets/icons/github.svg" width="52" height="52" alt="GitHub" title="GitHub" />
-  <img src="assets/icons/githubactions.svg" width="52" height="52" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="assets/icons/macos.svg" width="52" height="52" alt="macOS" title="macOS" />
-  <img src="assets/icons/linux.svg" width="52" height="52" alt="Linux" title="Linux" />
-  <img src="assets/icons/windows.svg" width="52" height="52" alt="Windows" title="Windows" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/mongodb.svg" /><img src="assets/icons/light/mongodb.svg" width="104" height="120" alt="MongoDB" title="MongoDB" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/mysql.svg" /><img src="assets/icons/light/mysql.svg" width="104" height="120" alt="MySQL" title="MySQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/docker.svg" /><img src="assets/icons/light/docker.svg" width="104" height="120" alt="Docker" title="Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/git.svg" /><img src="assets/icons/light/git.svg" width="104" height="120" alt="Git" title="Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/github.svg" /><img src="assets/icons/light/github.svg" width="104" height="120" alt="GitHub" title="GitHub" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/actions.svg" /><img src="assets/icons/light/actions.svg" width="104" height="120" alt="Actions" title="Actions" /></picture>
+</p>
+
+<h4>Systems</h4>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/macos.svg" /><img src="assets/icons/light/macos.svg" width="104" height="120" alt="macOS" title="macOS" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/linux.svg" /><img src="assets/icons/light/linux.svg" width="104" height="120" alt="Linux" title="Linux" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/dark/windows.svg" /><img src="assets/icons/light/windows.svg" width="104" height="120" alt="Windows" title="Windows" /></picture>
 </p>
 
 </div>
 
-<br />
-
-## 📊 GitHub, by the numbers
+## <img src="assets/icons/ui/graph.svg" width="24" height="24" alt="" />&nbsp; GitHub stats
 
 <div align="center">
 
@@ -94,14 +92,11 @@ I build **web apps** and **native apps** and care about two things: software tha
   </picture>
 </p>
 
-<sub>Generated daily from the GitHub API by <a href="https://github.com/whoismarios/whoismarios/blob/main/scripts/generate_stats.py">a small script</a> and <a href="https://github.com/whoismarios/whoismarios/actions/workflows/stats.yml">GitHub Actions</a>. No third-party services, so the numbers are always GitHub's own.</sub>
-
-</div>
+<sub>Generated hourly from the GitHub API by <a href="https://github.com/whoismarios/whoismarios/blob/main/scripts/generate_stats.py">this script</a>.</sub>
 
 <br />
+<br />
 
-<div align="center">
-
-<sub><i>"I have the high ground."</i> — but pull requests are always welcome.</sub>
+<a href="https://github.com/whoismarios"><img src="https://komarev.com/ghpvc/?username=whoismarios&label=Profile+views&color=0e6ba8&style=for-the-badge" alt="Profile views" /></a>
 
 </div>
