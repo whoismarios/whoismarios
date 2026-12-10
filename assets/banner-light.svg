@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Hello there.">
   <title>Hello there.</title>
   <defs>
-    <radialGradient id="bg" cx="50%" cy="78%" r="80%">
-      <stop offset="0" stop-color="#17305f"/><stop offset=".5" stop-color="#0a1328"/><stop offset="1" stop-color="#04060d"/>
+    <radialGradient id="bg" cx="50%" cy="74%" r="50%">
+      <stop offset="0" stop-color="#7db8ff" stop-opacity=".38"/><stop offset=".55" stop-color="#cfe4ff" stop-opacity=".28"/><stop offset="1" stop-color="#cfe4ff" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="beam" x1="0" x2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset=".05" stop-color="#eaf8ff"/><stop offset="1" stop-color="#a6e3ff"/>
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".05" stop-color="#f2fbff"/><stop offset="1" stop-color="#c4ecff"/>
     </linearGradient>
     <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#d0d7de"/><stop offset=".5" stop-color="#6e7781"/><stop offset="1" stop-color="#30363d"/>
     </linearGradient>
     <filter id="glow" x="-5%" y="-400%" width="110%" height="900%"><feGaussianBlur stdDeviation="14"/></filter>
     <filter id="glow2" x="-5%" y="-400%" width="110%" height="900%"><feGaussianBlur stdDeviation="4"/></filter>
-    <linearGradient id="fx" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".07" stop-color="#fff" stop-opacity="1"/><stop offset=".93" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-    <linearGradient id="fy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff" stop-opacity="1"/><stop offset=".78" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fx" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".04" stop-color="#fff" stop-opacity="1"/><stop offset=".96" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".1" stop-color="#fff" stop-opacity="1"/><stop offset=".8" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <mask id="mx"><rect width="1200" height="360" fill="url(#fx)"/></mask>
     <mask id="my"><rect width="1200" height="360" fill="url(#fy)"/></mask>
   </defs>
   <style>
     text { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
-    .s { fill: #fff; opacity: .15; animation: tw ease-in-out infinite; }
+    .s { fill: #1b3a78; opacity: .15; animation: tw ease-in-out infinite; }
     @keyframes tw { 0%,100% { opacity: .12 } 50% { opacity: var(--o) } }
     .fade { opacity: 0; animation: in 1.2s ease-out .4s forwards; }
     @keyframes in { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
@@ -207,14 +207,13 @@
     <circle class="s" cx="165" cy="103" r="1.4" style="animation-duration:3.7s;animation-delay:-0.1s;--o:0.67"/>
 
     <g class="fade">
-      <text x="600.0" y="160" text-anchor="middle" font-size="104" font-weight="300" letter-spacing="16" fill="#e6edf3">HELLO THERE<tspan fill="#58c4ff">.</tspan></text>
+      <path transform="translate(228.2 170)" d="M48.57-30.89L30.68-30.89Q29.02-30.89 29.02-29.33L29.02-3.02Q29.02 0 25.58 0L8.22 0Q6.55 0 5.98-0.62Q5.41-1.25 5.41-2.60L5.41-74.78Q5.41-77.17 7.38-77.17L27.14-77.17Q29.02-77.17 29.02-74.98L29.02-50.86Q29.02-48.78 30.89-48.78L48.36-48.78Q50.23-48.78 50.23-50.86L50.23-74.98Q50.23-77.17 52.10-77.17L71.86-77.17Q73.84-77.17 73.84-74.78L73.84-2.60Q73.84-1.25 73.27-0.62Q72.70 0 71.03 0L53.66 0Q50.23 0 50.23-3.02L50.23-29.33Q50.23-30.89 48.57-30.89M83.66-2.60L83.66-74.78Q83.66-77.17 85.63-77.17L141.79-77.17Q143.66-77.17 143.66-74.98L143.66-62.92Q143.66-60.11 140.96-60.11L109.66-60.11Q107.26-60.11 107.26-58.14L107.26-49.30Q107.26-47.11 109.14-47.11L127.86-47.11Q130.04-47.11 130.04-45.03L130.04-32.14Q130.04-31.41 129.62-30.89Q129.21-30.37 128.17-30.37L108.93-30.37Q107.26-30.37 107.26-28.91L107.26-18.51Q107.26-17.06 108.51-17.06L142.31-17.06Q144.60-17.06 144.60-15.08L144.60-2.29Q144.60-1.35 144.03-0.68Q143.46 0 142.10 0L86.46 0Q83.66 0 83.66-2.60M152.44-2.60L152.44-74.78Q152.44-77.17 154.42-77.17L174.18-77.17Q176.05-77.17 176.05-74.98L176.05-18.51Q176.05-17.06 177.30-17.06L208.60-17.06Q210.99-17.06 210.99-15.08L210.99-2.29Q210.99-1.35 210.37-0.68Q209.74 0 208.39 0L155.25 0Q153.58 0 153.01-0.62Q152.44-1.25 152.44-2.60M218.31-2.60L218.31-74.78Q218.31-77.17 220.29-77.17L240.05-77.17Q241.92-77.17 241.92-74.98L241.92-18.51Q241.92-17.06 243.17-17.06L274.47-17.06Q276.86-17.06 276.86-15.08L276.86-2.29Q276.86-1.35 276.24-0.68Q275.62 0 274.26 0L221.12 0Q219.46 0 218.88-0.62Q218.31-1.25 218.31-2.60M319.44 1.04Q308 1.04 299.58-3.80Q291.15-8.63 286.58-17.52Q282-26.42 282-38.38Q282-50.44 286.68-59.38Q291.36-68.33 299.78-73.27Q308.21-78.21 319.44-78.21Q330.67-78.21 339.04-73.27Q347.42-68.33 352.04-59.38Q356.67-50.44 356.67-38.38Q356.67-26.42 352.10-17.58Q347.52-8.74 339.15-3.85Q330.78 1.04 319.44 1.04M319.44-15.18Q326.20-15.18 329.06-20.38Q331.92-25.58 331.92-38.06Q331.92-50.96 329.01-56.58Q326.10-62.19 319.44-62.19Q312.68-62.19 309.72-56.58Q306.75-50.96 306.75-38.06Q306.75-25.58 309.61-20.38Q312.47-15.18 319.44-15.18M381.61-62.40L381.61-74.78Q381.61-75.82 382.23-76.49Q382.86-77.17 384.21-77.17L446.40-77.17Q447.75-77.17 448.38-76.49Q449-75.82 449-74.78L449-62.40Q449-60.42 446.71-60.42L428.30-60.42Q427.06-60.42 427.06-59.38L427.06-2.29Q427.06 0 425.08 0L405.32 0Q403.45 0 403.45-2.08L403.45-58.97Q403.45-60.42 402.30-60.42L384-60.42Q381.61-60.42 381.61-62.40M499.48-30.89L481.59-30.89Q479.93-30.89 479.93-29.33L479.93-3.02Q479.93 0 476.50 0L459.13 0Q457.46 0 456.89-0.62Q456.32-1.25 456.32-2.60L456.32-74.78Q456.32-77.17 458.30-77.17L478.06-77.17Q479.93-77.17 479.93-74.98L479.93-50.86Q479.93-48.78 481.80-48.78L499.27-48.78Q501.14-48.78 501.14-50.86L501.14-74.98Q501.14-77.17 503.02-77.17L522.78-77.17Q524.75-77.17 524.75-74.78L524.75-2.60Q524.75-1.25 524.18-0.62Q523.61 0 521.94 0L504.58 0Q501.14 0 501.14-3.02L501.14-29.33Q501.14-30.89 499.48-30.89M534.57-2.60L534.57-74.78Q534.57-77.17 536.54-77.17L592.70-77.17Q594.58-77.17 594.58-74.98L594.58-62.92Q594.58-60.11 591.87-60.11L560.57-60.11Q558.18-60.11 558.18-58.14L558.18-49.30Q558.18-47.11 560.05-47.11L578.77-47.11Q580.95-47.11 580.95-45.03L580.95-32.14Q580.95-31.41 580.54-30.89Q580.12-30.37 579.08-30.37L559.84-30.37Q558.18-30.37 558.18-28.91L558.18-18.51Q558.18-17.06 559.42-17.06L593.22-17.06Q595.51-17.06 595.51-15.08L595.51-2.29Q595.51-1.35 594.94-0.68Q594.37 0 593.02 0L537.38 0Q534.57 0 534.57-2.60M657.74-32.45L670.85-3.33Q671.37-1.98 670.80-0.99Q670.22 0 668.98 0L648.80 0Q646.62 0 645.99-2.18L636.22-29.02Q635.59-30.68 632.99-30.68L628.21-30.68Q627.48-30.68 627.22-30.21Q626.96-29.74 626.96-29.54L626.96-3.02Q626.96 0 623.53 0L606.06 0Q604.50 0 603.92-0.62Q603.35-1.25 603.35-2.60L603.35-74.78Q603.35-77.17 605.33-77.17L640.06-77.17Q655.14-77.17 663.46-71.40Q671.78-65.62 671.78-55.12Q671.78-50.23 670.02-46.07Q668.25-41.91 665.18-38.95Q662.11-35.98 658.16-34.42Q657.12-34.01 657.74-32.45M628.73-46.18L639.13-46.18Q643.08-46.18 645.21-48.26Q647.34-50.34 647.34-53.66Q647.34-57.62 644.69-59.70Q642.04-61.78 638.50-61.78L629.35-61.78Q626.96-61.78 626.96-59.70L626.96-48.36Q626.96-46.18 628.73-46.18M679.21-2.60L679.21-74.78Q679.21-77.17 681.18-77.17L737.34-77.17Q739.22-77.17 739.22-74.98L739.22-62.92Q739.22-60.11 736.51-60.11L705.21-60.11Q702.82-60.11 702.82-58.14L702.82-49.30Q702.82-47.11 704.69-47.11L723.41-47.11Q725.59-47.11 725.59-45.03L725.59-32.14Q725.59-31.41 725.18-30.89Q724.76-30.37 723.72-30.37L704.48-30.37Q702.82-30.37 702.82-28.91L702.82-18.51Q702.82-17.06 704.06-17.06L737.86-17.06Q740.15-17.06 740.15-15.08L740.15-2.29Q740.15-1.35 739.58-0.68Q739.01 0 737.66 0L682.02 0Q679.21 0 679.21-2.60" fill="#B58900"/>
     </g>
 
-    <!-- lightsaber: blade runs off the right edge -->
-    <g transform="translate(46 268)">
+    <g transform="translate(-6 268)">
       <g class="hum">
-        <g class="blade"><rect x="175" y="-26" width="1100" height="52" rx="26" fill="#1fa8ff" filter="url(#glow)" opacity=".85"/></g>
-        <g class="blade"><rect x="175" y="-11" width="1100" height="22" rx="11" fill="#3db8ff" filter="url(#glow2)"/></g>
+        <g class="blade"><rect x="175" y="-26" width="1100" height="52" rx="26" fill="#2b9bff" filter="url(#glow)" opacity=".55"/></g>
+        <g class="blade"><rect x="175" y="-11" width="1100" height="22" rx="11" fill="#2b9bff" filter="url(#glow2)"/></g>
         <g class="blade"><rect x="175" y="-6.5" width="1100" height="13" rx="6.5" fill="url(#beam)"/></g>
       </g>
       <g transform="translate(-28 0) scale(1.35)">

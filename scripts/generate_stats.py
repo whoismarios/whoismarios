@@ -32,11 +32,11 @@ EXCLUDE = {s.strip().lower() for s in os.environ.get("EXCLUDE_LANGS", "").split(
 # --------------------------------------------------------------------------- themes
 THEMES = {
     "dark": dict(
-        bg="#0d1117", border="#30363d", text="#e6edf3", muted="#8b949e", accent="#58c4ff",
+        bg="#0d1117", border="#30363d", star="#ffffff", text="#e6edf3", muted="#8b949e", accent="#58c4ff",
         track="#21262d", heat=["#161b22", "#0b3a5c", "#0e6ba8", "#2aa0e8", "#8fdcff"],
     ),
     "light": dict(
-        bg="#ffffff", border="#d0d7de", text="#1f2328", muted="#656d76", accent="#0969da",
+        bg="#ffffff", border="#d0d7de", star="#1b3a78", text="#1f2328", muted="#656d76", accent="#0969da",
         track="#eaeef2", heat=["#eaeef2", "#b6e3ff", "#54aeff", "#0969da", "#0a3069"],
     ),
 }
@@ -191,13 +191,34 @@ def streaks(days: dict[str, int]) -> dict:
                 first=ordered[0] if ordered else None)
 
 
+def sky(w: int, h: int, t: dict, seed: int) -> str:
+    """Faint, fading starfield behind a card so the page shares the banner's night sky."""
+    rnd = random.Random(seed)
+    stars = []
+    for _ in range(round(w * h / 2600)):
+        x, y = rnd.uniform(0, w), rnd.uniform(0, h)
+        r = rnd.choice([0.6, 0.8, 1, 1.2])
+        stars.append(
+            f'<circle class="st" cx="{x:.0f}" cy="{y:.0f}" r="{r}" style="--o:{0.12 + rnd.random() * 0.26:.2f};'
+            f'animation-duration:{3 + rnd.random() * 4:.1f}s;animation-delay:-{rnd.random() * 6:.1f}s"/>'
+        )
+    fade = lambda i, x2, y2: (f'<linearGradient id="sk{i}" x1="0" y1="0" x2="{x2}" y2="{y2}"><stop offset="0" stop-color="#fff" stop-opacity="0"/>'
+                              '<stop offset=".1" stop-color="#fff"/><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
+    return (f'<defs>{fade("x", 1, 0)}{fade("y", 0, 1)}'
+            f'<mask id="skm1"><rect width="{w}" height="{h}" fill="url(#skx)"/></mask>'
+            f'<mask id="skm2"><rect width="{w}" height="{h}" fill="url(#sky)"/></mask></defs>'
+            f'<g mask="url(#skm1)"><g mask="url(#skm2)">{"".join(stars)}</g></g>\n')
+
+
 def svg_open(w: int, h: int, t: dict, title: str) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(title)}">\n'
         f"<title>{escape(title)}</title>\n"
         f'<style>text{{font-family:{FONT}}} .t{{fill:{t["text"]}}} .m{{fill:{t["muted"]}}} .a{{fill:{t["accent"]}}}'
         f' .h{{font-size:15px;font-weight:600}} .v{{font-size:26px;font-weight:700}} .l{{font-size:12px}}'
-        f'</style>\n'
+        f' .st{{fill:{t["star"]};opacity:.15;animation:tw ease-in-out infinite}} @keyframes tw{{0%,100%{{opacity:.07}}50%{{opacity:var(--o)}}}}'
+        f' @media (prefers-reduced-motion:reduce){{.st{{animation:none;opacity:.2}}}}</style>\n'
+        + sky(w, h, t, w * 31 + h)
     )
 
 

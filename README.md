@@ -1,53 +1,39 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Hello there." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" width="100%" alt="Hello there." />
+</picture>
 
 </div>
 
 <br />
 
-## <img src="assets/icons/ui/person.svg" width="24" height="24" alt="" />&nbsp; About
+## <img src="assets/icons/ui/person.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; About
 
 <img src="https://lumiere-a.akamaihd.net/v1/images/image_24de51ea.gif" align="right" width="96" alt="Obi-Wan waving" />
 
-Software developer. I mostly build with **Next.js** and **Python**: web apps, APIs and the occasional native app.
+Software Engineer. I mostly build with **Next.js** and **Python**: web apps, APIs and the occasional native app.
+I also work with **AI**: agentic workflows, agentic architecture, MCP & more.
 
-Business informatics background, University of Reutlingen.
+M.Sc. Business informatics
 
 <br clear="right" />
 
-## <img src="assets/icons/ui/stack.svg" width="24" height="24" alt="" />&nbsp; Tech stack
+## <img src="assets/icons/ui/stack.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; Tech stack
 
-<details open>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-focus.svg" /><img src="assets/tech/light/h-focus.svg" width="790" alt="Focus" /></picture></summary>
-<br />
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/focus.svg" /><img src="assets/tech/light/focus.svg" width="830" alt="Go-to stack, AI and agents" /></picture></div>
-<br />
-</details>
+<div align="center">
 
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-web.svg" /><img src="assets/tech/light/h-web.svg" width="790" alt="Languages, web &amp; mobile" /></picture></summary>
-<br />
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/web.svg" /><img src="assets/tech/light/web.svg" width="830" alt="Languages, frontend, backend and native mobile" /></picture></div>
-<br />
-</details>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/focus.svg" /><img src="assets/tech/light/focus.svg" width="830" alt="Go-to stack and AI agents: Next.js, Python, TypeScript, React, Claude, MCP, LangChain and more" /></picture>
+</p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/compact.svg" /><img src="assets/tech/light/compact.svg" width="830" alt="Languages, frontend, backend, native mobile, databases, DevOps, cloud, automation, Microsoft and CRM, testing, tools and operating systems" /></picture>
+</p>
 
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-infra.svg" /><img src="assets/tech/light/h-infra.svg" width="790" alt="Data &amp; infrastructure" /></picture></summary>
-<br />
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/infra.svg" /><img src="assets/tech/light/infra.svg" width="830" alt="Databases, DevOps, cloud and automation" /></picture></div>
-<br />
-</details>
+</div>
 
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/h-more.svg" /><img src="assets/tech/light/h-more.svg" width="790" alt="Enterprise &amp; tools" /></picture></summary>
-<br />
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/more.svg" /><img src="assets/tech/light/more.svg" width="830" alt="Microsoft and CRM, testing, tools and operating systems" /></picture></div>
-<br />
-</details>
-
-
-## <img src="assets/icons/ui/graph.svg" width="24" height="24" alt="" />&nbsp; GitHub stats
+## <img src="assets/icons/ui/graph.svg" width="24" height="24" align="absmiddle" alt="" />&nbsp; GitHub stats
 
 <div align="center">
 
