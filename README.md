@@ -18,40 +18,34 @@ Business informatics background, University of Reutlingen.
 
 ## <img src="assets/icons/ui/stack.svg" width="24" height="24" alt="" />&nbsp; Tech stack
 
-<div align="center">
+<details open>
+<summary><b>Focus</b> &nbsp;<sub>Next.js · Python · AI agents &amp; MCP</sub></summary>
+<br />
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/focus.svg" /><img src="assets/tech/light/focus.svg" width="830" alt="Go-to stack, AI and agents" /></picture></div>
+<br />
+</details>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/gotostack.svg" /><img src="assets/tech/light/gotostack.svg" width="830" alt="Go-to stack" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/ai.svg" /><img src="assets/tech/light/ai.svg" width="830" alt="AI, agents and MCP" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/languages.svg" /><img src="assets/tech/light/languages.svg" width="410" alt="Languages" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/mobile.svg" /><img src="assets/tech/light/mobile.svg" width="410" alt="Native mobile" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/frontend.svg" /><img src="assets/tech/light/frontend.svg" width="410" alt="Frontend" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/backend.svg" /><img src="assets/tech/light/backend.svg" width="410" alt="Backend and APIs" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/data.svg" /><img src="assets/tech/light/data.svg" width="410" alt="Databases and messaging" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/devops.svg" /><img src="assets/tech/light/devops.svg" width="410" alt="DevOps and CI/CD" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/automation.svg" /><img src="assets/tech/light/automation.svg" width="410" alt="Automation" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/cloud.svg" /><img src="assets/tech/light/cloud.svg" width="410" alt="Cloud and hosting" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/microsoft.svg" /><img src="assets/tech/light/microsoft.svg" width="410" alt="Microsoft and CRM" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/testing.svg" /><img src="assets/tech/light/testing.svg" width="410" alt="Testing" /></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/tools.svg" /><img src="assets/tech/light/tools.svg" width="410" alt="Tools" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/systems.svg" /><img src="assets/tech/light/systems.svg" width="410" alt="Operating systems" /></picture>
-</p>
+<details>
+<summary><b>Languages, web &amp; mobile</b> &nbsp;<sub>Languages · Frontend · Backend · Native mobile</sub></summary>
+<br />
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/web.svg" /><img src="assets/tech/light/web.svg" width="830" alt="Languages, frontend, backend and native mobile" /></picture></div>
+<br />
+</details>
 
-</div>
+<details>
+<summary><b>Data &amp; infrastructure</b> &nbsp;<sub>Databases · DevOps · Cloud · Automation</sub></summary>
+<br />
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/infra.svg" /><img src="assets/tech/light/infra.svg" width="830" alt="Databases, DevOps, cloud and automation" /></picture></div>
+<br />
+</details>
+
+<details>
+<summary><b>Enterprise &amp; tools</b> &nbsp;<sub>Microsoft &amp; CRM · Testing · Tools · Systems</sub></summary>
+<br />
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/dark/more.svg" /><img src="assets/tech/light/more.svg" width="830" alt="Microsoft and CRM, testing, tools and operating systems" /></picture></div>
+<br />
+</details>
+
 
 ## <img src="assets/icons/ui/graph.svg" width="24" height="24" alt="" />&nbsp; GitHub stats
 
@@ -68,17 +62,12 @@ Business informatics background, University of Reutlingen.
   </picture>
 </p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg" />
-    <img src="assets/stats/streak-light.svg" width="830" alt="Contribution streak" />
-  </picture>
-</p>
+<br />
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg" />
-    <img src="assets/stats/activity-light.svg" width="830" alt="Contribution activity of the last year" />
+    <img src="assets/stats/activity-light.svg" width="830" alt="Contribution streak and activity of the last year" />
   </picture>
 </p>
 

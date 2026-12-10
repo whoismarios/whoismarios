@@ -198,7 +198,6 @@ def svg_open(w: int, h: int, t: dict, title: str) -> str:
         f'<style>text{{font-family:{FONT}}} .t{{fill:{t["text"]}}} .m{{fill:{t["muted"]}}} .a{{fill:{t["accent"]}}}'
         f' .h{{font-size:15px;font-weight:600}} .v{{font-size:26px;font-weight:700}} .l{{font-size:12px}}'
         f'</style>\n'
-        f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{t["bg"]}" stroke="{t["border"]}"/>\n'
     )
 
 
@@ -209,7 +208,7 @@ def icon(name: str, x: float, y: float, t: dict, size: int = 16) -> str:
 
 # --------------------------------------------------------------------------- cards
 def card_numbers(d: dict, t: dict) -> str:
-    w, h = 410, 210
+    w, h = 410, 190
     out = [svg_open(w, h, t, "GitHub in numbers")]
     out.append(f'<text class="t h" x="24" y="34">GitHub in numbers</text>')
     out.append(f'<text class="m l" x="{w-24}" y="34" text-anchor="end">all time</text>')
@@ -231,7 +230,7 @@ def card_numbers(d: dict, t: dict) -> str:
 
 
 def card_langs(d: dict, t: dict) -> str:
-    w, h = 410, 210
+    w, h = 410, 190
     out = [svg_open(w, h, t, "Most used languages")]
     out.append('<text class="t h" x="24" y="34">Most used languages</text>')
     out.append(f'<text class="m l" x="{w-24}" y="34" text-anchor="end">by code size</text>')
@@ -266,48 +265,41 @@ def card_langs(d: dict, t: dict) -> str:
     return "\n".join(out)
 
 
-def card_streak(d: dict, t: dict) -> str:
+def _streak_row(d: dict, t: dict, w: int) -> list[str]:
     s = streaks(d["days"])
-    w, h = 830, 130
-    out = [svg_open(w, h, t, "Contribution streak")]
     cols = [
         ("calendar", fmt(s["total"]), "Total contributions", f"since {s['first'][:4]}" if s["first"] else ""),
         ("flame", f'{s["current"]} days', "Current streak", "days in a row"),
         ("trophy", f'{s["longest"]} days', "Longest streak", "personal best"),
     ]
-    cw = w / 3
+    out, cw = [], w / 3
     for i, (ic, val, label, sub) in enumerate(cols):
         cx = i * cw + cw / 2
         if i:
-            out.append(f'<line x1="{i*cw}" y1="28" x2="{i*cw}" y2="{h-28}" stroke="{t["border"]}"/>')
-        out.append(f'<g>')
-        out.append(icon(ic, cx - 8, 22, t))
-        out.append(f'<text class="t" font-size="30" font-weight="700" x="{cx}" y="76" text-anchor="middle">{escape(val)}</text>')
-        out.append(f'<text class="t" font-size="13" font-weight="600" x="{cx}" y="98" text-anchor="middle">{escape(label)}</text>')
-        out.append(f'<text class="m l" x="{cx}" y="115" text-anchor="middle">{escape(sub)}</text>')
+            out.append(f'<line x1="{i*cw}" y1="14" x2="{i*cw}" y2="84" stroke="{t["border"]}"/>')
+        out.append("<g>")
+        out.append(icon(ic, cx - 8, 4, t))
+        out.append(f'<text class="t" font-size="28" font-weight="700" x="{cx}" y="50" text-anchor="middle">{escape(val)}</text>')
+        out.append(f'<text class="t" font-size="13" font-weight="600" x="{cx}" y="70" text-anchor="middle">{escape(label)}</text>')
+        out.append(f'<text class="m l" x="{cx}" y="86" text-anchor="middle">{escape(sub)}</text>')
         out.append("</g>")
-    out.append("</svg>\n")
-    return "\n".join(out)
+    return out
 
 
-def card_heatmap(d: dict, t: dict) -> str:
-    w, h = 830, 200
-    out = [svg_open(w, h, t, "Contributions in the last year")]
+def _heatmap(d: dict, t: dict, w: int, oy: int) -> tuple[list[str], int]:
+    out = []
     today = dt.date.today()
     # columns are weeks starting on Sunday, like GitHub
     start = today - dt.timedelta(days=(today.weekday() + 1) % 7) - dt.timedelta(weeks=52)
     cell, gap = 11.5, 3.2
-    left, top = 24, 62
+    left, top = 4, oy + 26
     year_total = sum(v for k, v in d["days"].items() if k >= start.isoformat())
-    out.append(f'<text class="t h" x="24" y="34">{fmt(year_total)} contributions in the last year</text>')
-    vals = [v for v in d["days"].values() if v > 0]
-    vals.sort()
+    out.append(f'<text class="t h" x="4" y="{oy + 4}">{fmt(year_total)} contributions in the last year</text>')
+    vals = sorted(v for v in d["days"].values() if v > 0)
     q = [vals[int(len(vals) * p)] for p in (0.25, 0.5, 0.75)] if vals else [1, 2, 3]
 
     def level(n: int) -> int:
-        if n <= 0:
-            return 0
-        return 1 + sum(n > x for x in q)
+        return 0 if n <= 0 else 1 + sum(n > x for x in q)
 
     last_month = None
     day = start
@@ -320,23 +312,31 @@ def card_heatmap(d: dict, t: dict) -> str:
             y = top + dow * (cell + gap)
             out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{cell}" height="{cell}" rx="3" fill="{t["heat"][level(n)]}"><title>{n} on {day.isoformat()}</title></rect>')
             if dow == 0 and day.month != last_month and day.day <= 7:
-                out.append(f'<text class="m l" x="{x:.1f}" y="{top-8}">{day.strftime("%b")}</text>')
+                out.append(f'<text class="m l" x="{x:.1f}" y="{top-6}">{day.strftime("%b")}</text>')
                 last_month = day.month
             day += dt.timedelta(days=1)
         else:
             continue
         break
-    # legend
-    lx = w - 24 - 5 * (cell + gap) - 60
-    out.append(f'<text class="m l" x="{lx}" y="{h-18}" text-anchor="end">Less</text>')
+    bottom = top + 7 * (cell + gap)
+    lx = w - 4 - 5 * (cell + gap) - 56
+    out.append(f'<text class="m l" x="{lx}" y="{bottom + 12}" text-anchor="end">Less</text>')
     for i in range(5):
-        out.append(f'<rect x="{lx + 8 + i*(cell+gap):.1f}" y="{h-28}" width="{cell}" height="{cell}" rx="3" fill="{t["heat"][i]}"/>')
-    out.append(f'<text class="m l" x="{lx + 8 + 5*(cell+gap) + 4:.1f}" y="{h-18}">More</text>')
+        out.append(f'<rect x="{lx + 8 + i*(cell+gap):.1f}" y="{bottom + 2}" width="{cell}" height="{cell}" rx="3" fill="{t["heat"][i]}"/>')
+    out.append(f'<text class="m l" x="{lx + 8 + 5*(cell+gap) + 4:.1f}" y="{bottom + 12}">More</text>')
+    return out, int(bottom + 22)
+
+
+def card_activity(d: dict, t: dict) -> str:
+    w = 830
+    heat, h = _heatmap(d, t, w, 112)
+    out = [svg_open(w, h, t, "Contribution streak and activity")]
+    out += _streak_row(d, t, w) + heat
     out.append("</svg>\n")
     return "\n".join(out)
 
 
-CARDS = {"numbers": card_numbers, "languages": card_langs, "streak": card_streak, "activity": card_heatmap}
+CARDS = {"numbers": card_numbers, "languages": card_langs, "activity": card_activity}
 
 
 def main() -> None:
